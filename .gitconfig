@@ -1,0 +1,6 @@
+[user]
+	name = Yasmin Teixeira
+	email = yasmin67-art@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
